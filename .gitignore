@@ -1,0 +1,44 @@
+
+# Raw terminal logs and command history
+logs/
+*.log
+
+# Private screenshots and evidence
+screenshots/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# AWS credentials and configuration
+.aws/
+credentials
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Original AWS deployment configuration
+/replication.json
+
+# Private IAM configurations
+/iam/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local editor settings
+.vscode/
+
+# Python temporary files
+__pycache__/
+*.pyc
