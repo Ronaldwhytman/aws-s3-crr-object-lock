@@ -364,3 +364,39 @@ Technical documentation, architecture diagrams, repository publication, and reso
 - [S3 Replication](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html)
 - [S3 Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html)
 - [AWS CLI Documentation](https://docs.aws.amazon.com/cli/)
+
+---
+
+## Professional Portfolio and Engineering Case Study
+
+This project forms part of my professional Cloud Engineering
+and DevOps portfolio, demonstrating hands-on experience in
+AWS infrastructure, cloud security, multi-region storage,
+disaster recovery, Linux and Git-based version control.
+
+The professional case study provides a detailed overview of:
+
+- Business problems and project objectives.
+- Cloud infrastructure architecture.
+- Engineering responsibilities and decisions.
+- IAM security implementation.
+- Cross-Region Replication.
+- Object Lock and WORM data protection.
+- Disaster recovery simulation.
+- Testing and data integrity validation.
+- Troubleshooting experience.
+- Measurable project outcomes.
+- Professional skills demonstrated.
+- Technical interview preparation.
+- Project limitations and future enhancements.
+
+### View the Complete Professional Portfolio
+
+[Professional Engineering Portfolio and Case Study](docs/portfolio.md)
+
+### Professional Skills
+
+`AWS` `Amazon S3` `IAM` `AWS CLI` `Linux` `Bash`
+`JSON` `Git` `GitHub` `Cloud Security`
+`Disaster Recovery` `Data Protection`
+`Infrastructure Management` `Technical Documentation`
